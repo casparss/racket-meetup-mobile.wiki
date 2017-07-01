@@ -1,2 +1,2 @@
 * [Custom form controls in Angular 2](https://blog.thoughtram.io/angular/2016/07/27/custom-form-controls-in-angular-2.html)
-* [Strategies for detecting scroll position in A2](https://stackoverflow.com/questions/40664766/how-to-detect-scroll-to-bottom-of-html-element/42547136#42547136)
+* [Strategies for detecting scroll position in A2 (useful for lazy loading)](https://stackoverflow.com/questions/40664766/how-to-detect-scroll-to-bottom-of-html-element/42547136#42547136)
