@@ -4,3 +4,9 @@ In /Applications/Xcode.app/Contents/Developer/platforms/iPhoneOS.platform/Device
 
 ln -s 10.3.1\ \(14E8301\) 10.3.2
 ... to create a symlink of 10.3.2 to the latest DeviceSupport version available in 10.x.
+
+
+**This is the latest work around to the problem:
+
+cd `xcode-select --print-path`/Platforms/iPhoneOS.platform/DeviceSupport
+ln -sfn "`find . -type d -maxdepth 1 -exec basename {} \; | sort -n | tail -1`" Latest
