@@ -9,6 +9,8 @@ https://ionicframework.com/docs/intro/deploying/
 
 
 ### Put this in your bash_profile
+```
 export ANDROID_HOME=/Users/caswork/Library/Android/sdk
 export export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
 export JAVA_HOME=`/usr/libexec/java_home -v 1.8`
+```
